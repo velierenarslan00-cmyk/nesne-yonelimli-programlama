@@ -1,0 +1,10 @@
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\bin\Debug\SelectedItems.exe.config
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\bin\Debug\SelectedItems.exe
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\bin\Debug\SelectedItems.pdb
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\obj\Debug\SelectedItems.csproj.AssemblyReference.cache
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\obj\Debug\SelectedItems.Form1.resources
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\obj\Debug\SelectedItems.Properties.Resources.resources
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\obj\Debug\SelectedItems.csproj.GenerateResource.cache
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\obj\Debug\SelectedItems.csproj.CoreCompileInputs.cache
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\obj\Debug\SelectedItems.exe
+C:\Users\Yusuf\Desktop\SelectedItems\SelectedItems\obj\Debug\SelectedItems.pdb
